@@ -21,16 +21,6 @@ This project groups 18,484 online customers into 11 segments based on how recent
 - **Period:** July 2005 to July 2008
 - **Size:** 60,398 order lines, 27,659 orders, 18,484 customers, total sales 29,358,677.22
 
-## Files in this repository
-
-| File | What it is |
-|---|---|
-| `RFM_Analysis_Task.pbix` | The Power BI dashboard |
-| `RFM_Ready_Data.xlsx` | Cleaned data with RFM scores and segments (Customers, Sales, Products, Segments sheets) |
-| `RFM_Lookup_and_Check.xlsx` | Corrected segment table, expected results used to check the dashboard, and notes |
-| `RFM_Table.xlsx` | Original segment table (before fixes) |
-| `screenshots/` | Images of the 3 dashboard pages |
-
 ## Steps followed
 
 ### 1. Data cleaning
