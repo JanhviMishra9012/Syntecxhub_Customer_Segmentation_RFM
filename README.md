@@ -93,8 +93,8 @@ The original `RFM_Table.xlsx` had three problems:
 ## How to open
 
 1. Download or clone this repository.
-2. Open `RFM_Analysis_Task.pbix` in Power BI Desktop.
-3. If Power BI asks for the data file, go to **Transform data → Data source settings → Change Source** and point it to `RFM_Ready_Data.xlsx` on your computer.
+2. Open `RFM Analysis Task.pbix` in Power BI Desktop.
+3. If Power BI asks for the data file, go to **Transform data → Data source settings → Change Source** and point it to `RFM Corrected Data.xlsx` on your computer.
 
 ## Tools used
 
